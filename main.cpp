@@ -20,17 +20,40 @@ void cube_value() {
     (void)cube;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int calm_crescent();
-extern "C" void swift_boulder();
-extern "C" void cobalt_boulder();
-extern "C" void hidden_hollow();
+extern "C" void lunar_fjord();
+extern "C" void cobalt_meadow();
+extern "C" void vivid_summit();
+extern "C" void still_lantern();
 
 int main() {
     count_down();
     reverse_text();
     cube_value();
-    swift_boulder();
-    cobalt_boulder();
-    hidden_hollow();
+    least_multiple();
+    merge_text();
+    lunar_fjord();
+    cobalt_meadow();
+    vivid_summit();
+    still_lantern();
     return calm_crescent();
 }
